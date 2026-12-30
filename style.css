@@ -330,6 +330,9 @@ section + section,
 .map {
   background-position: 50% 100%;
 }
+.sprite.bird {
+  background: url(bird.svg) center / contain no-repeat;
+}
 .rocket {
   background-position: 100% 100%;
 }
