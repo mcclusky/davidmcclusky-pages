@@ -620,65 +620,6 @@ article h1 {
   }
 }
 
-.lab,
-.result {
-  padding: clamp(18px, 4vw, 32px);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-}
-.lab fieldset {
-  border: 0;
-  padding: 0;
-  margin: 0;
-  min-width: 0;
-}
-.lab legend,
-.result h2 {
-  font-size: 22px;
-  font-weight: 640;
-  letter-spacing: -0.03em;
-  padding: 0;
-}
-.lab fieldset p {
-  color: var(--muted);
-  margin: 4px 0 18px;
-}
-.lab label {
-  display: flex;
-  align-items: start;
-  gap: 12px;
-  padding: 8px 0;
-  cursor: pointer;
-}
-.lab input {
-  width: 19px;
-  height: 19px;
-  margin: 3px 0 0;
-  accent-color: var(--blue);
-  flex: none;
-}
-.lab button[type='submit'] {
-  background: var(--ink);
-  color: var(--bg);
-  padding: 11px 18px;
-  border-radius: 9px;
-  font-size: 15px;
-}
-.lab button[type='submit']:hover {
-  background: var(--blue);
-}
-.result {
-  margin: 20px 0;
-  background: var(--tint);
-  scroll-margin: 24px;
-}
-.result ol {
-  font: 14px/1.7 var(--mono);
-  padding-left: 24px;
-}
-.result .map {
-  margin-bottom: 12px;
-}
 [hidden] {
   display: none;
 }

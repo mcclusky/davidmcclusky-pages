@@ -7,7 +7,7 @@
 &lt;p&gt;Every unusual customer configuration can turn into another paragraph in a quickstart. If the problem only appears behind a particular corporate proxy, I’d put the fix in troubleshooting and keep the main path short.&lt;/p&gt;
 &lt;p&gt;There’s a useful test here. Delete the proposed sentence and hand the instructions to someone with a new account. If they can still complete the task, ask who actually needs that sentence and when.&lt;/p&gt;
 &lt;p&gt;The number I’d want to see a month later is how many new developers got a map on screen without help. A quieter support queue alone can’t tell me that.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://davidmcclusky.dev/labs/quickstart/&quot;&gt;Try fixing a broken map tutorial in the lab →&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;https://davidmcclusky.dev/work/support/&quot;&gt;How we turn support cases into better developer docs →&lt;/a&gt;&lt;/p&gt;
 </description></item><item><title>Before you hire your first forward-deployed engineer</title><link>https://davidmcclusky.dev/notes/first-forward-deployed-engineer/</link><guid>https://davidmcclusky.dev/notes/first-forward-deployed-engineer/</guid><pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate><description>&lt;p&gt;A customer asks for an engineer to sit with their team for six weeks. The account team has a launch date, engineering has a backlog, and everybody agrees the customer is important.&lt;/p&gt;
 &lt;p&gt;I’d want three more things on paper before committing anyone.&lt;/p&gt;
 &lt;h2&gt;What will run in production?&lt;/h2&gt;
