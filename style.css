@@ -743,3 +743,35 @@ article h1 {
   .resume article a { color: inherit; }
   .resume ul, .resume li + li, .resume > p + p { margin-top: 3pt; }
 }
+
+.project-feature {
+  display: grid;
+  grid-template-columns: 48% 1fr;
+  align-items: center;
+  gap: clamp(24px, 4vw, 44px);
+  padding: 36px 0;
+  border-top: 1px solid var(--line);
+}
+.project-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  outline: 1px solid var(--line);
+}
+.project-feature p {
+  margin: 12px 0 20px;
+  line-height: 1.65;
+  color: var(--body);
+}
+.project-feature:hover .link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 700px) {
+  .project-feature {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 28px 0;
+  }
+}
