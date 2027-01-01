@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What should the next developer never have to ask? — David McClusky</title><meta name="description" content="How a resolved support case can become a better quickstart.">
+<title>No support case should ever need to be solved twice — David McClusky</title><meta name="description" content="How a resolved support case can become a better quickstart.">
 <link rel="canonical" href="https://davidmcclusky.dev/notes/the-next-developer/"><link rel="icon" href="/favicon.svg">
-<meta property="og:title" content="What should the next developer never have to ask? — David McClusky"><meta property="og:description" content="How a resolved support case can become a better quickstart."><meta property="og:image" content="https://davidmcclusky.dev/nyc.webp">
+<meta property="og:title" content="No support case should ever need to be solved twice — David McClusky"><meta property="og:description" content="How a resolved support case can become a better quickstart."><meta property="og:image" content="https://davidmcclusky.dev/nyc.webp">
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="David McClusky’s Notes">
 <link rel="preload" href="/inter.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch{}</script>
@@ -13,16 +13,19 @@
 <button id="toggle" aria-controls="nav" aria-expanded="false" aria-label="Navigation menu"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M3 8h18M3 16h18"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M5 5l14 14M19 5 5 19"/></svg></button>
 <nav id="nav"><a href="/notes/" aria-current="true">Notes</a><a href="/work/" >Work</a><a href="/labs/" >Projects</a><a href="/talks/" >Talks</a><a href="/about/" >About</a></nav>
 <button id="theme" aria-label="Change theme"><svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg><svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button></header>
-<main id="main" class="wrap reading"><a href="/notes/" class="back"><svg aria-hidden="true" class="icon left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20 12H4m7-7-7 7 7 7"/></svg> Notes</a><article><span class="sprite books" aria-hidden="true"></span><h1>What should the next developer never have to ask?</h1>
- <div class="meta"><time datetime="2026-12-18">Dec 18, 2026</time> · Technical support</div><div class="prose"><p>Imagine a developer following a map tutorial. The sample runs, the page loads, and the map is blank. Forty minutes later, a support engineer spots the problem. The tutorial assumes a service has already been enabled.</p>
-<p>The engineer sends the missing step. The map appears. The case closes.</p>
-<p>Here’s the question I’d add to the closeout form. <strong>Could someone following our published instructions have avoided this?</strong></p>
-<p>If the answer is no, I’d give an AI assistant a narrow job. Find the sentence that assumes prior knowledge, propose the smallest correction, and write down how to test it. Leave the customer’s configuration out of the example.</p>
-<p>Then I’d ask someone to try the revised tutorial in a fresh project. If the map still doesn’t load, we’ve learned something useful. Maybe the error message needs to name the disabled service. Maybe the setup tool should catch it before the developer ever sees a blank page.</p>
-<h2>The cost of one more paragraph</h2>
-<p>Every unusual customer configuration can turn into another paragraph in a quickstart. If the problem only appears behind a particular corporate proxy, I’d put the fix in troubleshooting and keep the main path short.</p>
-<p>There’s a useful test here. Delete the proposed sentence and hand the instructions to someone with a new account. If they can still complete the task, ask who actually needs that sentence and when.</p>
-<p>The number I’d want to see a month later is how many new developers got a map on screen without help. A quieter support queue alone can’t tell me that.</p>
+<main id="main" class="wrap reading"><a href="/notes/" class="back"><svg aria-hidden="true" class="icon left" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M20 12H4m7-7-7 7 7 7"/></svg> Notes</a><article><span class="sprite books" aria-hidden="true"></span><h1>No support case should ever need to be solved twice</h1>
+ <div class="meta"><time datetime="2026-12-18">Dec 18, 2026</time> · Technical support</div><div class="prose"><p>No support case should ever need to be solved twice.</p>
+<p>For decades, we’ve treated technical support as a queue to be cleared. A developer hits a wall, files a ticket, an engineer helps them work around it, and we close the case. SLA met. Problem solved.</p>
+<p>Except it isn’t.</p>
+<p>Every single support case is a signal—a direct pointer to a gap in your developer experience. Maybe the documentation was ambiguous. Maybe a code sample was outdated. Maybe the knowledge base missed an edge case, or the product itself has a friction point that shouldn&#39;t exist.</p>
+<p>When we just close the ticket, we leave the pothole in the road for the next developer to hit.</p>
+<p>With AI agents, we can finally close that loop and build a self-healing developer experience.</p>
+<p>Instead of treating a resolved ticket as the finish line, an agentic workflow treats it as the starting gun:</p>
+<p>Identify the root cause: Agents analyze resolved cases continuously to pinpoint why the developer got stuck in the first place.</p>
+<p>Generate the fix automatically: If it’s a docs gap, an agent opens a PR with clearer guidance or a working code sample. If it’s a knowledge base gap, it drafts a verified troubleshooting article. If it’s a product defect or feature gap, it files a structured, reproduction-ready issue directly with engineering.</p>
+<p>Ship with human review: Engineers and DevRel review, approve, and merge—turning one-off reactive fixes into permanent, compounding improvements.</p>
+<p>The ultimate goal of technical support isn&#39;t faster ticket resolution. It’s making the next ticket unnecessary.</p>
+<p>When your developer experience heals itself from every friction point it encounters, support stops being a reactive cost center and becomes your fastest engine for product quality.</p>
 <p><a href="/work/support/">How we turn support cases into better developer docs →</a></p>
 </div></article>
  <section><h2>Read next</h2><div class="list"><a class="row" href="/notes/first-forward-deployed-engineer/"><span class="sprite pack" aria-hidden="true"></span><div><strong>Before you hire your first forward-deployed engineer</strong><span>Three questions to answer before embedding engineers with customers.</span></div><time datetime="2026-12-04">Dec 4, 2026</time><svg aria-hidden="true" class="icon right" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></section></main>
